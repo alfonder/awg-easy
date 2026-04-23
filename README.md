@@ -1,5 +1,7 @@
 # AmnewziaWG Easy
 
+**NOTE** The project is archived, since the parent [wg-easy](https://github.com/wg-easy/wg-easy/) project now has the similar functionality.
+
 You have found the easiest way to install & manage WireGuard on any Linux host!
 
 <p align="center">
